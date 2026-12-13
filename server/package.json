@@ -1,0 +1,7 @@
+{
+  "name": "meguri-map-server",
+  "private": true,
+  "description": "Meguri-Map の入口サーバー（ポート 8740）。npm の依存なし、Node 24 の標準モジュールだけ。",
+  "engines": { "node": ">=22" },
+  "scripts": { "start": "node server.mjs" }
+}

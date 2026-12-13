@@ -1,0 +1,1 @@
+{"name":"meguri-web-tools","private":true,"type":"module","dependencies":{"@protomaps/basemaps":"5.7.2","maplibre-gl":"6.20.0","pmtiles":"4.5.0"},"devDependencies":{"playwright-core":"^1.65.1"}}

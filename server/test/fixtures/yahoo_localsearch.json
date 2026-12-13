@@ -1,0 +1,284 @@
+{
+ "ResultInfo": {
+  "Count": 2,
+  "Total": 203,
+  "Start": 1,
+  "Status": 200,
+  "Description": "",
+  "Copyright": "",
+  "Latency": 0.022
+ },
+ "Feature": [
+  {
+   "Id": "10004866391",
+   "Gid": "zzX4DYtUCNo",
+   "Name": "めるへん",
+   "Geometry": {
+    "Type": "point",
+    "Coordinates": "139.7611423,35.6715884"
+   },
+   "Category": [
+    "カフェ,喫茶店"
+   ],
+   "Description": "",
+   "Style": [],
+   "Property": {
+    "Uid": "73444849fe15b423f505fb49a545cf0dbaafbb7b",
+    "CassetteId": "a8bcd9450c541521bba8260a9170f8a7",
+    "Yomi": "メルヘン",
+    "Country": {
+     "Code": "JP",
+     "Name": "日本"
+    },
+    "Address": "東京都中央区銀座６丁目３－１６",
+    "AddressElement": [
+     {
+      "Name": "東京都",
+      "Kana": "とうきょうと",
+      "Level": "prefecture"
+     },
+     {
+      "Name": "中央区",
+      "Kana": "ちゅうおうく",
+      "Level": "city"
+     },
+     {
+      "Name": "銀座",
+      "Kana": "ぎんざ",
+      "Level": "oaza"
+     },
+     {
+      "Name": "６丁目",
+      "Kana": "６ちょうめ",
+      "Level": "aza"
+     }
+    ],
+    "GovernmentCode": "13102",
+    "AddressMatchingLevel": "6",
+    "Tel1": "03-3571-5402",
+    "Genre": [
+     {
+      "Code": "0115001",
+      "Name": "カフェ"
+     },
+     {
+      "Code": "0115002",
+      "Name": "喫茶店"
+     }
+    ],
+    "Building": [
+     {
+      "Id": "B@bVusqn0ra",
+      "Name": "泰明ビル本館",
+      "Floor": "5",
+      "Area": "158"
+     }
+    ],
+    "Area": [
+     {
+      "Code": "000024",
+      "Name": "銀座・有楽町"
+     }
+    ],
+    "Station": [
+     {
+      "Id": "22641",
+      "SubId": "2264101",
+      "Name": "銀座",
+      "Railway": "東京メトロ丸ノ内線/東京メトロ銀座線/東京メトロ日比谷線",
+      "Exit": "C2",
+      "ExitId": "3818",
+      "Distance": "229",
+      "Time": "2",
+      "Geometry": {
+       "Type": "point",
+       "Coordinates": "139.762858,35.672554"
+      }
+     },
+     {
+      "Id": "22951",
+      "SubId": "2295101",
+      "Name": "日比谷",
+      "Railway": "都営三田線/東京メトロ千代田線/東京メトロ日比谷線",
+      "Exit": "A1",
+      "ExitId": "5108",
+      "Distance": "321",
+      "Time": "4",
+      "Geometry": {
+       "Type": "point",
+       "Coordinates": "139.761750,35.673266"
+      }
+     },
+     {
+      "Id": "23036",
+      "SubId": "2303602",
+      "Name": "有楽町",
+      "Railway": "東京メトロ有楽町線",
+      "Exit": "A0(東側)",
+      "ExitId": "5372",
+      "Distance": "362",
+      "Time": "4",
+      "Geometry": {
+       "Type": "point",
+       "Coordinates": "139.762717,35.673301"
+      }
+     }
+    ],
+    "CreateDate": "2021-01-13T19:29:13+09:00",
+    "SmartPhoneCouponFlag": "false",
+    "OpenForBusiness": "",
+    "Detail": {
+     "ZipCode": "1040061",
+     "Altitude": "3",
+     "Copyright": "© LY Corporation",
+     "CassetteOwner": "LY Corporation",
+     "CassetteHeader": "LY Corporation",
+     "CassetteFooter": "LY Corporation",
+     "CassetteOwnerUrl": "",
+     "CassetteOwnerMobileUrl": "",
+     "PcUrl1": "",
+     "CassetteOwnerLogoImage": "https://olp-pctr.c.yimg.jp/dk/iwiz-olp/58/d8a23e9e64a4c817227ab09858bc1330/info/1d/6a/thumbnail/image1315468293.png",
+     "YUrl": "https://map.yahoo.co.jp/place?gid=zzX4DYtUCNo&zoom=17&maptype=basic&fr=YOLP_localSearch_map"
+    }
+   }
+  },
+  {
+   "Id": "187131",
+   "Gid": "gc9Cr7WKwTc",
+   "Name": "プロント銀座コリドー店",
+   "Geometry": {
+    "Type": "point",
+    "Coordinates": "139.7603560,35.6717548"
+   },
+   "Category": [
+    "PRONTO"
+   ],
+   "Description": "",
+   "Style": [],
+   "Property": {
+    "Uid": "7885c3b2bb5c63d4afb073bcb9f52cbb6e7d3c00",
+    "CassetteId": "4f20d833838a6e5eb70e55811ae36a2f",
+    "Yomi": "プロントギンザコリドーテン",
+    "Country": {
+     "Code": "JP",
+     "Name": "日本"
+    },
+    "Address": "東京都中央区銀座6丁目2",
+    "AddressElement": [
+     {
+      "Name": "東京都",
+      "Kana": "とうきょうと",
+      "Level": "prefecture"
+     },
+     {
+      "Name": "中央区",
+      "Kana": "ちゅうおうく",
+      "Level": "city"
+     },
+     {
+      "Name": "銀座",
+      "Kana": "ぎんざ",
+      "Level": "oaza"
+     },
+     {
+      "Name": "６丁目",
+      "Kana": "６ちょうめ",
+      "Level": "aza"
+     }
+    ],
+    "GovernmentCode": "13102",
+    "AddressMatchingLevel": "6",
+    "LandmarkCode": "11601130009",
+    "Tel1": "03-3571-7715",
+    "Genre": [
+     {
+      "Code": "0115001",
+      "Name": "カフェ"
+     }
+    ],
+    "Building": [
+     {
+      "Id": "B@jsiWgUSzr",
+      "Name": "プロント銀座コリドー店",
+      "Floor": "2",
+      "Area": "32"
+     }
+    ],
+    "Area": [
+     {
+      "Code": "000024",
+      "Name": "銀座・有楽町"
+     }
+    ],
+    "Station": [
+     {
+      "Id": "22951",
+      "SubId": "2295101",
+      "Name": "日比谷",
+      "Railway": "都営三田線/東京メトロ千代田線/東京メトロ日比谷線",
+      "Exit": "A1",
+      "ExitId": "5108",
+      "Distance": "281",
+      "Time": "3",
+      "Geometry": {
+       "Type": "point",
+       "Coordinates": "139.761750,35.673266"
+      }
+     },
+     {
+      "Id": "22641",
+      "SubId": "2264101",
+      "Name": "銀座",
+      "Railway": "東京メトロ丸ノ内線/東京メトロ銀座線/東京メトロ日比谷線",
+      "Exit": "C2",
+      "ExitId": "3818",
+      "Distance": "295",
+      "Time": "3",
+      "Geometry": {
+       "Type": "point",
+       "Coordinates": "139.762858,35.672554"
+      }
+     },
+     {
+      "Id": "23036",
+      "SubId": "2303602",
+      "Name": "有楽町",
+      "Railway": "東京メトロ有楽町線",
+      "Exit": "A0(西側)",
+      "ExitId": "5369",
+      "Distance": "372",
+      "Time": "4",
+      "Geometry": {
+       "Type": "point",
+       "Coordinates": "139.762586,35.673321"
+      }
+     }
+    ],
+    "CreateDate": "2013-06-18T05:03:35+09:00",
+    "SmartPhoneCouponFlag": "false",
+    "OpenForBusiness": "",
+    "Detail": {
+     "Bkid": "1802686",
+     "ZipCode": "1040061",
+     "GuideInformation": [
+      {
+       "Coordinates": "139.7604782,35.6717215",
+       "GuidePointName": "出入口",
+       "GuidePointLevel": "10",
+       "GuidePointDistance": "12"
+      }
+     ],
+     "CassetteOwner": "(C)ゼンリン",
+     "CassetteHeader": "(C)ゼンリン",
+     "CassetteFooter": "(C)ゼンリン",
+     "CassetteOwnerUrl": "",
+     "CassetteOwnerMobileUrl": "",
+     "Copyright": "",
+     "PcUrl1": "",
+     "CassetteOwnerLogoImage": "",
+     "YUrl": "https://map.yahoo.co.jp/place?gid=gc9Cr7WKwTc&zoom=17&maptype=basic&fr=YOLP_localSearch_map"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,191 @@
+{
+ "results": {
+  "api_version": "1.30",
+  "results_available": 2,
+  "results_returned": "2",
+  "results_start": 1,
+  "shop": [
+   {
+    "id": "J000187642",
+    "name": "希林",
+    "logo_image": "https://imgfp.hotp.jp/SYS/cmn/images/common/diary/custom/m30_img_noimage.gif",
+    "name_kana": "ちゅうかそうぼうきりん",
+    "address": "千葉県千葉市稲毛区緑町２－１４－３",
+    "station_name": "みどり台",
+    "ktai_coupon": 1,
+    "large_service_area": {
+     "code": "SS10",
+     "name": "関東"
+    },
+    "service_area": {
+     "code": "SA14",
+     "name": "千葉"
+    },
+    "large_area": {
+     "code": "Z014",
+     "name": "千葉"
+    },
+    "middle_area": {
+     "code": "Y115",
+     "name": "千葉・稲毛"
+    },
+    "small_area": {
+     "code": "XBI1",
+     "name": "西千葉"
+    },
+    "lat": 35.6239594358,
+    "lng": 140.0992034596,
+    "genre": {
+     "name": "中華",
+     "catch": "中華料理",
+     "code": "G007"
+    },
+    "budget": {
+     "code": "B001",
+     "name": "1501～2000円",
+     "average": "昼700～800円／夜700円～800円"
+    },
+    "catch": "駅近で便利な店。 こだわりの絶品ラーメン",
+    "capacity": 29,
+    "access": "京成千葉線みどり台駅から徒歩1分です。",
+    "mobile_access": "京成千葉線みどり台駅から徒歩1分です｡",
+    "urls": {
+     "pc": "https://www.hotpepper.jp/strJ000187642/?vos=nhppalsa000016"
+    },
+    "photo": {
+     "pc": {
+      "l": "https://imgfp.hotp.jp/IMGH/54/62/P019165462/P019165462_238.jpg",
+      "m": "https://imgfp.hotp.jp/IMGH/54/62/P019165462/P019165462_168.jpg",
+      "s": "https://imgfp.hotp.jp/IMGH/54/62/P019165462/P019165462_58_s.jpg"
+     },
+     "mobile": {
+      "l": "https://imgfp.hotp.jp/IMGH/54/62/P019165462/P019165462_168.jpg",
+      "s": "https://imgfp.hotp.jp/IMGH/54/62/P019165462/P019165462_100.jpg"
+     }
+    },
+    "open": "水～日、祝日、祝前日: 11:30～14:00 （料理L.O. 13:50）17:30～21:00 （料理L.O. 20:50）",
+    "close": "月、火",
+    "party_capacity": "",
+    "other_memo": "",
+    "shop_detail_memo": "",
+    "budget_memo": "",
+    "wedding": "応相談",
+    "course": "なし",
+    "free_drink": "なし",
+    "free_food": "なし",
+    "private_room": "なし",
+    "horigotatsu": "なし",
+    "tatami": "なし",
+    "card": "利用不可",
+    "non_smoking": "全面禁煙",
+    "charter": "貸切不可",
+    "parking": "あり ：1台",
+    "barrier_free": "あり ：車椅子可(トイレもOK)",
+    "show": "なし",
+    "karaoke": "なし",
+    "band": "不可",
+    "tv": "なし",
+    "lunch": "あり",
+    "midnight": "営業していない",
+    "english": "なし",
+    "pet": "不可",
+    "child": "お子様連れ歓迎 ：子ども用椅子あり",
+    "wifi": "なし",
+    "coupon_urls": {
+     "pc": "https://www.hotpepper.jp/strJ000187642/map/?vos=nhppalsa000016",
+     "sp": "https://www.hotpepper.jp/strJ000187642/scoupon/?vos=nhppalsa000016"
+    }
+   },
+   {
+    "id": "J000811611",
+    "name": "麺処 まるわ",
+    "logo_image": "https://imgfp.hotp.jp/SYS/cmn/images/common/diary/custom/m30_img_noimage.gif",
+    "name_kana": "めんどころまるわ",
+    "address": "千葉県千葉市稲毛区轟町４－１－１３",
+    "station_name": "作草部",
+    "ktai_coupon": 1,
+    "large_service_area": {
+     "code": "SS10",
+     "name": "関東"
+    },
+    "service_area": {
+     "code": "SA14",
+     "name": "千葉"
+    },
+    "large_area": {
+     "code": "Z014",
+     "name": "千葉"
+    },
+    "middle_area": {
+     "code": "Y115",
+     "name": "千葉・稲毛"
+    },
+    "small_area": {
+     "code": "XBI1",
+     "name": "西千葉"
+    },
+    "lat": 35.6251494296,
+    "lng": 140.1141638162,
+    "genre": {
+     "name": "ラーメン",
+     "catch": "ラーメン",
+     "code": "G013"
+    },
+    "budget": {
+     "code": "B001",
+     "name": "1501～2000円",
+     "average": "昼1000円／夜1000円"
+    },
+    "catch": "カウンター席で気軽に オシャレな店内",
+    "capacity": 16,
+    "access": "千葉都市モノレール｢作草部｣駅から徒歩1分です。",
+    "mobile_access": "千葉都市ﾓﾉﾚｰﾙ｢作草部｣駅から徒歩1分です｡",
+    "urls": {
+     "pc": "https://www.hotpepper.jp/strJ000811611/?vos=nhppalsa000016"
+    },
+    "photo": {
+     "pc": {
+      "l": "https://imgfp.hotp.jp/IMGH/55/98/P038205598/P038205598_238.jpg",
+      "m": "https://imgfp.hotp.jp/IMGH/55/98/P038205598/P038205598_168.jpg",
+      "s": "https://imgfp.hotp.jp/IMGH/55/98/P038205598/P038205598_58_s.jpg"
+     },
+     "mobile": {
+      "l": "https://imgfp.hotp.jp/IMGH/55/98/P038205598/P038205598_168.jpg",
+      "s": "https://imgfp.hotp.jp/IMGH/55/98/P038205598/P038205598_100.jpg"
+     }
+    },
+    "open": "火～金、祝前日: 11:00～14:30 （料理L.O. 14:15 ドリンクL.O. 14:15）17:30～22:30 （料理L.O. 22:15 ドリンクL.O. 22:15）土、日、祝日: 11:00～15:00 （料理L.O. 14:45 ドリンクL.O. 14:45）17:00～22:00 （料理L.O. 21:45 ドリンクL.O. 21:45）",
+    "close": "月",
+    "party_capacity": "",
+    "other_memo": "カウンター席あり",
+    "shop_detail_memo": "",
+    "budget_memo": "",
+    "wedding": "",
+    "free_drink": "なし",
+    "free_food": "なし",
+    "private_room": "なし",
+    "horigotatsu": "なし",
+    "tatami": "なし",
+    "card": "利用不可",
+    "non_smoking": "全面禁煙",
+    "charter": "貸切不可",
+    "parking": "あり",
+    "barrier_free": "なし",
+    "show": "なし",
+    "karaoke": "なし",
+    "band": "不可",
+    "tv": "なし",
+    "lunch": "あり",
+    "midnight": "営業していない",
+    "english": "なし",
+    "pet": "不可",
+    "child": "お子様連れ歓迎",
+    "wifi": "なし",
+    "coupon_urls": {
+     "pc": "https://www.hotpepper.jp/strJ000811611/map/?vos=nhppalsa000016",
+     "sp": "https://www.hotpepper.jp/strJ000811611/scoupon/?vos=nhppalsa000016"
+    }
+   }
+  ]
+ }
+}

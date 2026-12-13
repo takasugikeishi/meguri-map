@@ -1,0 +1,5 @@
+_bulk/
+__pycache__/
+.env
+.env.*
+!.env.example

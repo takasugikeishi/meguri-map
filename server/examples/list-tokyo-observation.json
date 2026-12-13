@@ -1,0 +1,205 @@
+{
+ "id": "p92522d6508ad",
+ "answer_type": "list",
+ "title": "東京駅そば 無料展望スペース 比べ",
+ "request": "東京駅の近くで、無料で入れる展望スペースを比べたい（開いている時間と場所を地図で見比べる）",
+ "condition": "東京駅周辺（徒歩圏内）で、無料で入れる展望スペースを開館時間と特徴で比べる",
+ "origin": {
+  "lat": 35.6812,
+  "lng": 139.7671
+ },
+ "depart_at": "2026-11-29T15:00:00+09:00",
+ "stops": [
+  {
+   "place_id": null,
+   "name": "東京ミッドタウン八重洲 5F テラス（イノベーションフィールド八重洲）",
+   "address": "東京都中央区八重洲2-2-1 東京ミッドタウン八重洲 5F",
+   "lat": 35.679695,
+   "lng": 139.769165,
+   "coord_source": "geocode",
+   "status": "confirmed",
+   "evidence": [
+    {
+     "kind": "official_site",
+     "condition": "営業時間（5F 交流ラウンジ）",
+     "url": "https://www.yaesu.tokyo-midtown.com/innovation-field",
+     "checked_at": "2026-11-28",
+     "result": "open",
+     "quote": "4F・5F イノベーションフィールド八重洲 9:00～22:00（5F　交流ラウンジ 平日11:00～22:00／土日祝11:00～19:00）",
+     "url_check": "ok",
+     "http": 200,
+     "quote_check": "found"
+    }
+   ],
+   "hours": "平日 11:00〜22:00 ／ 土日祝 11:00〜19:00（イノベーションフィールド全体 9:00〜22:00）",
+   "hours_url": "https://www.yaesu.tokyo-midtown.com/innovation-field",
+   "note": "東京駅八重洲口（東口）に直結した複合ビルの5階にある屋外テラス。丸の内側とは反対の「八重洲・東側」アングルで東京駅周辺を望む。東京駅直結。土日祝は19:00閉館と早めの点に注意。",
+   "arrive": null,
+   "depart": null,
+   "attributes": [
+    {
+     "name": "階数（高さ）",
+     "value": "5F（屋外テラス）",
+     "url": "https://www.yaesu.tokyo-midtown.com/innovation-field"
+    },
+    {
+     "name": "眺望",
+     "value": "東京駅八重洲口側・東京駅東側のアングル（丸の内側とは逆）",
+     "url": "https://www.yaesu.tokyo-midtown.com/innovation-field"
+    },
+    {
+     "name": "土日祝の閉館時間",
+     "value": "19:00（他の2か所より早い）",
+     "url": "https://www.yaesu.tokyo-midtown.com/innovation-field"
+    },
+    {
+     "name": "東京駅からのアクセス",
+     "value": "東京駅直結（八重洲地下街経由）",
+     "url": "https://www.yaesu.tokyo-midtown.com/innovation-field"
+    }
+   ],
+   "category": "無料展望スペース"
+  },
+  {
+   "place_id": null,
+   "name": "KITTEガーデン（KITTE丸の内 屋上庭園）",
+   "address": "東京都千代田区丸の内2-7-2 JPタワー KITTE 6F",
+   "lat": 35.679085,
+   "lng": 139.764679,
+   "coord_source": "geocode",
+   "status": "confirmed",
+   "evidence": [
+    {
+     "kind": "official_site",
+     "condition": "無料で入れる・営業時間",
+     "url": "https://marunouchi.jp-kitte.jp/guide/facilities.jsp",
+     "checked_at": "2026-11-28",
+     "result": "open",
+     "quote": "[平日]11:00～23:00  [土日祝]11:00～22:00 ※天候により閉鎖する場合がございます。",
+     "url_check": "ok",
+     "http": 200,
+     "quote_check": "found"
+    },
+    {
+     "kind": "official_site",
+     "condition": "入場無料",
+     "url": "https://marunouchi.jp-kitte.jp/guide/facilities.jsp",
+     "checked_at": "2026-11-28",
+     "result": "present",
+     "quote": "無料",
+     "url_check": "ok",
+     "http": 200,
+     "quote_check": "missing",
+     "rejected": [
+      "引用が無い・短すぎる"
+     ]
+    }
+   ],
+   "hours": "平日 11:00〜23:00 ／ 土日祝 11:00〜22:00（天候により閉鎖あり）",
+   "hours_url": "https://marunouchi.jp-kitte.jp/guide/facilities.jsp",
+   "note": "東京駅丸の内駅舎（赤レンガ）を真上から見下ろす約1,500㎡の屋上庭園。在来線・新幹線の発着も見える。JR東京駅丸の内南口から徒歩1分。",
+   "arrive": null,
+   "depart": null,
+   "attributes": [
+    {
+     "name": "階数（高さ）",
+     "value": "6F（屋上庭園）",
+     "url": "https://marunouchi.jp-kitte.jp/guide/facilities.jsp"
+    },
+    {
+     "name": "眺望",
+     "value": "東京駅丸の内駅舎を真上から・新幹線ホームも見える",
+     "url": "https://marunouchi.jp-kitte.jp/guide/facilities.jsp"
+    },
+    {
+     "name": "スペース",
+     "value": "約1,500㎡（屋外庭園）",
+     "url": "https://marunouchi.jp-kitte.jp/guide/facilities.jsp"
+    },
+    {
+     "name": "閉鎖リスク",
+     "value": "天候により閉鎖あり（屋外）",
+     "url": "https://marunouchi.jp-kitte.jp/guide/facilities.jsp"
+    }
+   ],
+   "category": "無料展望スペース"
+  },
+  {
+   "place_id": null,
+   "name": "新丸ビル ガーデンテラス（丸の内ハウス 7F）",
+   "address": "東京都千代田区丸の内1-5-1 新丸ビル 7F",
+   "lat": 35.682579,
+   "lng": 139.764313,
+   "coord_source": "geocode",
+   "status": "confirmed",
+   "evidence": [
+    {
+     "kind": "official_listing",
+     "condition": "営業時間・テラス開放時間",
+     "url": "https://visit-chiyoda.tokyo/app/spot/detail/999",
+     "checked_at": "2026-11-28",
+     "result": "open",
+     "quote": "平日 土曜 11：00〜23：00 日曜 祝日 11：00〜22：00",
+     "url_check": "ok",
+     "http": 200,
+     "quote_check": "not_found",
+     "rejected": [
+      "引用が出典ページに無い"
+     ]
+    },
+    {
+     "kind": "official_listing",
+     "condition": "テラス開放時間の確認",
+     "url": "https://visit-chiyoda.tokyo/app/spot/detail/999",
+     "checked_at": "2026-11-28",
+     "result": "open",
+     "quote": "テラス開放時間も同様ですが、強風などにより閉鎖する場合がございます。",
+     "url_check": "ok",
+     "http": 200,
+     "quote_check": "found"
+    }
+   ],
+   "hours": "平日・土曜 11:00〜23:00 ／ 日曜・祝日 11:00〜22:00（強風などで閉鎖あり）",
+   "hours_url": "https://visit-chiyoda.tokyo/app/spot/detail/999",
+   "note": "東京駅丸の内駅舎を正面からやや高めのアングルで望むオープンテラス。JR東京駅丸の内北口から徒歩1分。テラスへの入場は無料で、フロア内飲食店からのテイクアウトも可能。",
+   "arrive": null,
+   "depart": null,
+   "attributes": [
+    {
+     "name": "階数（高さ）",
+     "value": "7F（屋外テラス）",
+     "url": "https://visit-chiyoda.tokyo/app/spot/detail/999"
+    },
+    {
+     "name": "眺望",
+     "value": "東京駅丸の内駅舎を正面から・ビル街のパノラマ",
+     "url": "https://visit-chiyoda.tokyo/app/spot/detail/999"
+    },
+    {
+     "name": "閉鎖リスク",
+     "value": "強風などにより閉鎖あり（屋外）",
+     "url": "https://visit-chiyoda.tokyo/app/spot/detail/999"
+    }
+   ],
+   "category": "無料展望スペース"
+  }
+ ],
+ "legs": [],
+ "route_source": "none",
+ "stay_min": 15,
+ "profile_hints": [
+  "無料で入れる展望スペースを比べたい",
+  "開いている時間と場所で比較したい"
+ ],
+ "notes": "【3か所の比べどころ】\n\n① KITTEガーデン（6F 屋上庭園）\n→ 東京駅の「赤レンガ屋根」を真上から見下ろせる唯一の場所。新幹線の発着も目の前。公式が「無料」と明記。平日〜土曜は23:00まで開いており3か所で最も遅くまで利用可能。ただし屋外のため雨・強風で閉鎖あり。\n\n② 新丸ビル ガーデンテラス 7F（丸の内ハウス）\n→ 東京駅丸の内駅舎を「正面・やや引いたアングル」で望む開放テラス。建物内飲食店からのテイクアウトも可能で、天気が良ければ夜景も楽しめる。KITTEガーデンと営業時間はほぼ同じ（日祝22:00）。強風閉鎖リスクあり。\n\n③ 東京ミッドタウン八重洲 5F テラス\n→ 八重洲口（東口）直結で「東側から東京駅を見る」珍しいアングル。天候の影響が比較的少ない屋内テラス寄りの構造。ただし土日祝は19:00閉館と早め注意。\n\n【2026-11-29（日曜）15:00出発の場合の注意点】\n・KITTEガーデン：日曜22:00まで → 15:00〜問題なし\n・新丸ビルテラス：日曜22:00まで → 15:00〜問題なし\n・ミッドタウン八重洲：日曜祝19:00まで → 15:00〜でも4時間あり、時間に余裕をもって訪問を\n\n【丸ビル35Fについて】\n丸ビル（千代田区丸の内2-4-1）の35階にも無料の展望スペースがあるとされていますが、公式サイト（marunouchi.com）に展望スペースとしての案内ページが見当たらず、営業時間・無料の公式確認が取れなかったため今回は候補に含めていません。",
+ "created_at": "2026-11-28T01:38:48.465Z",
+ "updated_at": "2026-11-28T01:38:48.465Z",
+ "revision": 1,
+ "session_id": "7272b112-b4f4-4b8a-ac68-45daaa3a5c27",
+ "claude": {
+  "turns": 41,
+  "cost_usd": 0.9743805,
+  "capped": null
+ },
+ "elapsed_ms": 270476
+}

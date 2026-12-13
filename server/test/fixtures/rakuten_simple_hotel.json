@@ -1,0 +1,49 @@
+{
+ "pagingInfo": { "recordCount": 2, "pageCount": 1, "page": 1, "first": 1, "last": 2 },
+ "hotels": [
+  {
+   "hotel": [
+    {
+     "hotelBasicInfo": {
+      "hotelNo": 1001,
+      "hotelName": "試験のホテル 千葉駅前",
+      "hotelInformationUrl": "https://travel.rakuten.co.jp/HOTEL/1001/1001.html",
+      "planListUrl": "https://hotel.travel.rakuten.co.jp/hotelinfo/plan/1001",
+      "reviewUrl": "https://travel.rakuten.co.jp/HOTEL/1001/review.html",
+      "hotelKanaName": "しけんのほてる",
+      "hotelMinCharge": 6800,
+      "latitude": 35.6128,
+      "longitude": 140.1139,
+      "postalCode": "260-0031",
+      "address1": "千葉県",
+      "address2": "千葉市中央区新千葉1-1-1",
+      "telephoneNo": "043-000-0000",
+      "access": "JR千葉駅より徒歩2分",
+      "nearestStation": "千葉",
+      "reviewCount": 1234,
+      "reviewAverage": 4.21
+     }
+    }
+   ]
+  },
+  {
+   "hotel": [
+    {
+     "hotelBasicInfo": {
+      "hotelNo": 1002,
+      "hotelName": "試験の旅館",
+      "hotelInformationUrl": "https://travel.rakuten.co.jp/HOTEL/1002/1002.html",
+      "hotelMinCharge": 12000,
+      "latitude": 35.615,
+      "longitude": 140.11,
+      "address1": "千葉県",
+      "address2": "千葉市中央区富士見2-2-2",
+      "telephoneNo": "043-111-1111",
+      "reviewCount": 0,
+      "reviewAverage": 0
+     }
+    }
+   ]
+  }
+ ]
+}

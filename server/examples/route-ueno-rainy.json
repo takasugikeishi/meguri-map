@@ -1,0 +1,309 @@
+{
+ "id": "pe5a155299e54",
+ "answer_type": "route",
+ "title": "雨の上野 午後ミュージアム巡り（2026-11-29）",
+ "request": "雨の日に一人で楽しめる屋内の場所を、上野駅の周りで午後に2〜3か所回りたい",
+ "condition": "雨の日でも屋内で一人でゆっくり楽しめる、上野公園の美術館・博物館を午後に2〜3か所回れる",
+ "origin": {
+  "lat": 35.7141,
+  "lng": 139.7774
+ },
+ "depart_at": "2026-11-29T13:00:00+09:00",
+ "stops": [
+  {
+   "place_id": null,
+   "name": "国立西洋美術館（ターナー展）",
+   "address": "東京都台東区上野公園7番7号",
+   "lat": 35.714954,
+   "lng": 139.775375,
+   "coord_source": "geocode",
+   "status": "confirmed",
+   "evidence": [
+    {
+     "kind": "official_site",
+     "condition": "2026-11-29に開催中の屋内展覧会があること",
+     "url": "https://www.nmwa.go.jp/jp/exhibitions/2026turner.html",
+     "checked_at": "2026-11-28",
+     "result": "held",
+     "quote": "2026年10月24日[土]－2027年2月21日[日]",
+     "url_check": "ok",
+     "http": 200,
+     "quote_check": "found"
+    },
+    {
+     "kind": "official_site",
+     "condition": "2026-11-29（日曜）の開館時間",
+     "url": "https://www.nmwa.go.jp/jp/exhibitions/2026turner.html",
+     "checked_at": "2026-11-28",
+     "result": "open",
+     "quote": "9:30～17:30（金・土曜日は～20:00）",
+     "url_check": "ok",
+     "http": 200,
+     "quote_check": "found"
+    },
+    {
+     "kind": "official_site",
+     "condition": "2026-11-29が休館日でないこと",
+     "url": "https://www.nmwa.go.jp/jp/exhibitions/2026turner.html",
+     "checked_at": "2026-11-28",
+     "result": "open",
+     "quote": "月曜日、11月24日、12月28日～2027年1月1日、1月12日",
+     "url_check": "ok",
+     "http": 200,
+     "quote_check": "not_found",
+     "rejected": [
+      "引用が出典ページに無い"
+     ]
+    }
+   ],
+   "hours": "9:30〜17:30（金・土は20:00まで）月曜休",
+   "hours_url": "https://www.nmwa.go.jp/jp/exhibitions/2026turner.html",
+   "note": "【③16:10〜17:30ごろ】東京都美術館から徒歩約7分、上野駅に最も近い出口に戻る形。テート美術館 ターナー展（〜2027/2/21）開催中。世界遺産の本館建築（ル・コルビュジエ設計）も見どころ。最後に訪れても17:00まで入館可。",
+   "arrive": "2026-11-29T04:08:00.000Z",
+   "depart": "2026-11-29T04:23:00.000Z",
+   "category": "美術館"
+  },
+  {
+   "place_id": null,
+   "name": "東京国立博物館（大徳寺展）",
+   "address": "東京都台東区上野公園13-9",
+   "lat": 35.717556,
+   "lng": 139.775543,
+   "coord_source": "geocode",
+   "status": "confirmed",
+   "evidence": [
+    {
+     "kind": "official_site",
+     "condition": "2026-11-29に開催中の屋内展覧会があり、開館していること",
+     "url": "https://www.tnm.jp/modules/r_free_page/index.php?id=2770",
+     "checked_at": "2026-11-28",
+     "result": "held",
+     "posted_at": "2026-10-14",
+     "quote": "2026年10月14日（水）～12月6日（日）",
+     "url_check": "ok",
+     "http": 200,
+     "quote_check": "found"
+    },
+    {
+     "kind": "official_site",
+     "condition": "2026-11-29（日曜）の開館時間",
+     "url": "https://www.tnm.jp/modules/r_free_page/index.php?id=2770",
+     "checked_at": "2026-11-28",
+     "result": "open",
+     "quote": "9時30分～17時00分",
+     "url_check": "ok",
+     "http": 200,
+     "quote_check": "found"
+    }
+   ],
+   "hours": "9:30〜17:00（入館は16:30まで）金・土は20:00まで",
+   "hours_url": "https://www.tnm.jp/modules/r_free_page/index.php?id=2770",
+   "note": "【①13:10〜14:30ごろ】上野駅（公園改札）から徒歩約12分。開創700年記念 特別展「大徳寺　本朝無双之禅苑」開催中（会期〜12/6）。広大な常設展も雨宿りに最適。",
+   "arrive": "2026-11-29T04:27:00.000Z",
+   "depart": "2026-11-29T04:42:00.000Z",
+   "category": "博物館"
+  },
+  {
+   "place_id": null,
+   "name": "東京都美術館（オルセー美術館展）",
+   "address": "東京都台東区上野公園8-36",
+   "lat": 35.717754,
+   "lng": 139.772598,
+   "coord_source": "geocode",
+   "status": "confirmed",
+   "evidence": [
+    {
+     "kind": "official_site",
+     "condition": "2026-11-29に開催中の屋内展覧会があること",
+     "url": "https://www.tobikan.jp/exhibition/2026_orsay.html",
+     "checked_at": "2026-11-28",
+     "result": "held",
+     "quote": "2026年11月14日(土)～2027年3月28日(日)",
+     "url_check": "ok",
+     "http": 200,
+     "quote_check": "found"
+    },
+    {
+     "kind": "official_site",
+     "condition": "2026-11-29（日曜）の開館時間と休館日",
+     "url": "https://www.tobikan.jp/exhibition/2026_orsay.html",
+     "checked_at": "2026-11-28",
+     "result": "open",
+     "quote": "9:30〜17:30、金曜日は20:00まで（入室は閉室の30分前まで）",
+     "url_check": "ok",
+     "http": 200,
+     "quote_check": "found"
+    },
+    {
+     "kind": "official_site",
+     "condition": "2026-11-29が休館日でないこと",
+     "url": "https://www.tobikan.jp/exhibition/2026_orsay.html",
+     "checked_at": "2026-11-28",
+     "result": "open",
+     "quote": "月曜日、11月24日(火)、12月22日(火)～2027年1月3日(日)、1月12日(火)、3月23日(火)",
+     "url_check": "ok",
+     "http": 200,
+     "quote_check": "found"
+    }
+   ],
+   "hours": "9:30〜17:30（金曜は20:00まで）第1・第3月曜休",
+   "hours_url": "https://www.tobikan.jp/exhibition/2026_orsay.html",
+   "note": "【②14:40〜16:00ごろ】東京国立博物館から徒歩約6分。開館100周年記念「オルセー美術館所蔵　いまを生きる歓び」開催中。印象派の名作112点。11/29（日）は開館（休館日は月曜と一部火曜のみ）。",
+   "arrive": "2026-11-29T04:47:00.000Z",
+   "depart": "2026-11-29T05:02:00.000Z",
+   "category": "美術館"
+  }
+ ],
+ "legs": [
+  {
+   "from": -1,
+   "to": 0,
+   "depart": "2026-11-29T04:00:00.000Z",
+   "arrive": "2026-11-29T04:08:00.000Z",
+   "duration_s": 480,
+   "parts": [
+    {
+     "from": {
+      "lat": 35.7141,
+      "lng": 139.7774
+     },
+     "to": {
+      "lat": 35.714954,
+      "lng": 139.775375
+     },
+     "mode": "walk",
+     "depart": "2026-11-29T13:00:00+09:00",
+     "arrive": "2026-11-29T13:08:00+09:00",
+     "duration_s": 480,
+     "wait_s": 0,
+     "transfers": 0,
+     "summary": "徒歩9分",
+     "estimated": false,
+     "steps": [
+      {
+       "mode": "walk",
+       "vehicle": "徒歩",
+       "line": "",
+       "agency": "",
+       "headsign": "",
+       "from": "出発地",
+       "to": "到着地",
+       "depart": "2026-11-29T13:00:00+09:00",
+       "arrive": "2026-11-29T13:08:00+09:00",
+       "duration_s": 524,
+       "distance_m": 633,
+       "estimated": false
+      }
+     ],
+     "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=35.7141%2C139.7774&destination=35.714954%2C139.775375&travelmode=walking"
+    }
+   ]
+  },
+  {
+   "from": 0,
+   "to": 1,
+   "depart": "2026-11-29T04:23:00.000Z",
+   "arrive": "2026-11-29T04:27:00.000Z",
+   "duration_s": 240,
+   "parts": [
+    {
+     "from": {
+      "lat": 35.714954,
+      "lng": 139.775375
+     },
+     "to": {
+      "lat": 35.717556,
+      "lng": 139.775543
+     },
+     "mode": "walk",
+     "depart": "2026-11-29T13:23:00+09:00",
+     "arrive": "2026-11-29T13:27:00+09:00",
+     "duration_s": 240,
+     "wait_s": 0,
+     "transfers": 0,
+     "summary": "徒歩5分",
+     "estimated": false,
+     "steps": [
+      {
+       "mode": "walk",
+       "vehicle": "徒歩",
+       "line": "",
+       "agency": "",
+       "headsign": "",
+       "from": "出発地",
+       "to": "到着地",
+       "depart": "2026-11-29T13:23:00+09:00",
+       "arrive": "2026-11-29T13:27:00+09:00",
+       "duration_s": 291,
+       "distance_m": 350,
+       "estimated": false
+      }
+     ],
+     "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=35.714954%2C139.775375&destination=35.717556%2C139.775543&travelmode=walking"
+    }
+   ]
+  },
+  {
+   "from": 1,
+   "to": 2,
+   "depart": "2026-11-29T04:42:00.000Z",
+   "arrive": "2026-11-29T04:47:00.000Z",
+   "duration_s": 300,
+   "parts": [
+    {
+     "from": {
+      "lat": 35.717556,
+      "lng": 139.775543
+     },
+     "to": {
+      "lat": 35.717754,
+      "lng": 139.772598
+     },
+     "mode": "walk",
+     "depart": "2026-11-29T13:42:00+09:00",
+     "arrive": "2026-11-29T13:47:00+09:00",
+     "duration_s": 300,
+     "wait_s": 0,
+     "transfers": 0,
+     "summary": "徒歩5分",
+     "estimated": false,
+     "steps": [
+      {
+       "mode": "walk",
+       "vehicle": "徒歩",
+       "line": "",
+       "agency": "",
+       "headsign": "",
+       "from": "出発地",
+       "to": "到着地",
+       "depart": "2026-11-29T13:42:00+09:00",
+       "arrive": "2026-11-29T13:47:00+09:00",
+       "duration_s": 303,
+       "distance_m": 356,
+       "estimated": false
+      }
+     ],
+     "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=35.717556%2C139.775543&destination=35.717754%2C139.772598&travelmode=walking"
+    }
+   ]
+  }
+ ],
+ "route_source": "B",
+ "stay_min": 15,
+ "profile_hints": [
+  "雨の日に楽しめる屋内の場所を希望",
+  "一人で過ごせる場所を希望",
+  "上野駅周辺で午後に2〜3か所回りたい"
+ ],
+ "notes": "【おすすめ順路タイムライン（2026-11-29 日曜）】\n\n🚶 13:00 上野駅（公園改札）出発\n↓ 徒歩 約12分\n\n🏯 13:10〜14:30 ①東京国立博物館「大徳寺展」（約80分）\n　→ 閉館17:00・最終入館16:30なので午後イチが安心\n↓ 徒歩 約6分\n\n🖼 14:40〜16:00 ②東京都美術館「オルセー美術館展」（約80分）\n　→ 開館100周年記念の大型展。印象派の名作が一堂に\n↓ 徒歩 約7分\n\n🌊 16:10〜17:30 ③国立西洋美術館「ターナー展」（約80分）\n　→ 最終入館17:00・上野駅に一番近く〆にぴったり\n\n各館の入館料は事前にオンラインチケットを購入しておくと当日の窓口待ちをスキップできます（特にオルセー展は混雑が予想されます）。",
+ "created_at": "2026-11-28T01:38:27.349Z",
+ "updated_at": "2026-11-28T01:38:27.349Z",
+ "revision": 1,
+ "session_id": "caa542ee-dc45-4e7e-99b0-fd581d544018",
+ "claude": {
+  "turns": 27,
+  "cost_usd": 0.7054745,
+  "capped": null
+ },
+ "elapsed_ms": 249834
+}

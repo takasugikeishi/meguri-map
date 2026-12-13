@@ -1,0 +1,22 @@
+{
+ "at": "2026-11-28T03:35:12.109Z",
+ "profile_get_A": {
+  "ok": false,
+  "down": true
+ },
+ "sources_get_A": {
+  "ok": false,
+  "down": true
+ },
+ "mock_profile_get": {
+  "mock": true,
+  "interests": [],
+  "notes": [],
+  "history": []
+ },
+ "mock_profile_put": {
+  "saved": false,
+  "mock": true
+ },
+ "mock_sources": []
+}

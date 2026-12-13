@@ -1,0 +1,253 @@
+{
+ "id": "pmock00000001",
+ "title": "見本: 秋葉原でカプセルトイを回る",
+ "request": "見本の依頼",
+ "item": "見本のカプセルトイ",
+ "origin": {
+  "lat": 35.6984,
+  "lng": 139.7731
+ },
+ "depart_at": "2026-11-29T13:00:00+09:00",
+ "stops": [
+  {
+   "place_id": "mock:a1",
+   "name": "見本ガチャ館 中央通り店",
+   "lat": 35.70035,
+   "lng": 139.77155,
+   "evidence": [
+    {
+     "kind": "maker_official",
+     "url": "https://example.com/maker_official/17957052",
+     "checked_at": "2026-11-26",
+     "result": "present",
+     "source_name": "見本"
+    }
+   ],
+   "status": "confirmed",
+   "address": "東京都千代田区外神田（見本）",
+   "arrive": "2026-11-29T04:04:28.000Z",
+   "depart": "2026-11-29T04:14:28.000Z"
+  },
+  {
+   "place_id": "mock:a2",
+   "name": "見本ホビー 3F",
+   "lat": 35.70214,
+   "lng": 139.77089,
+   "evidence": [
+    {
+     "kind": "shop_official",
+     "url": "https://example.com/shop_official/17954460",
+     "checked_at": "2026-11-23",
+     "result": "present",
+     "source_name": "見本"
+    },
+    {
+     "kind": "sns",
+     "url": "https://example.com/sns/17956188",
+     "checked_at": "2026-11-25",
+     "result": "present",
+     "source_name": "見本"
+    }
+   ],
+   "status": "confirmed",
+   "address": "東京都千代田区外神田（見本）",
+   "arrive": "2026-11-29T04:18:04.000Z",
+   "depart": "2026-11-29T04:28:04.000Z"
+  },
+  {
+   "place_id": "mock:a3",
+   "name": "見本カプセルステーション",
+   "lat": 35.70312,
+   "lng": 139.77311,
+   "evidence": [
+    {
+     "kind": "sns",
+     "url": "https://example.com/sns/17950140",
+     "checked_at": "2026-11-18",
+     "result": "present",
+     "source_name": "見本"
+    }
+   ],
+   "status": "confirmed",
+   "address": "東京都千代田区外神田（見本）",
+   "arrive": "2026-11-29T04:32:01.000Z",
+   "depart": "2026-11-29T04:42:01.000Z"
+  },
+  {
+   "place_id": "mock:a4",
+   "name": "見本ゲームセンター 末広町",
+   "lat": 35.70283,
+   "lng": 139.77177,
+   "evidence": [
+    {
+     "kind": "field",
+     "url": "https://example.com/field/17957916",
+     "checked_at": "2026-11-27",
+     "result": "present",
+     "source_name": "見本"
+    }
+   ],
+   "status": "confirmed",
+   "address": "東京都千代田区外神田（見本）",
+   "arrive": "2026-11-29T04:44:11.000Z",
+   "depart": "2026-11-29T04:54:11.000Z"
+  },
+  {
+   "place_id": "mock:a5",
+   "name": "見本トイズ 外神田",
+   "lat": 35.69931,
+   "lng": 139.77026,
+   "evidence": [
+    {
+     "kind": "maker_official",
+     "url": "https://example.com/maker_official/17944956",
+     "checked_at": "2026-11-12",
+     "result": "present",
+     "source_name": "見本"
+    },
+    {
+     "kind": "field",
+     "url": "https://example.com/field/17923356",
+     "checked_at": "2026-10-18",
+     "result": "soldout",
+     "source_name": "見本"
+    }
+   ],
+   "status": "confirmed",
+   "address": "東京都千代田区外神田（見本）",
+   "arrive": "2026-11-29T05:01:22.000Z",
+   "depart": "2026-11-29T05:11:22.000Z"
+  },
+  {
+   "place_id": "mock:a6",
+   "name": "見本ガチャ 万世橋",
+   "lat": 35.69745,
+   "lng": 139.77002,
+   "evidence": [
+    {
+     "kind": "maker_official",
+     "url": "https://example.com/maker_official/17929404",
+     "checked_at": "2026-10-25",
+     "result": "present",
+     "source_name": "見本"
+    }
+   ],
+   "status": "confirmed",
+   "address": "東京都千代田区外神田（見本）",
+   "arrive": "2026-11-29T05:14:58.000Z",
+   "depart": "2026-11-29T05:24:58.000Z"
+  },
+  {
+   "place_id": "mock:u1",
+   "name": "見本ショップ 昌平橋",
+   "lat": 35.6982,
+   "lng": 139.7682,
+   "evidence": [],
+   "reasons": [
+    "根拠が無い"
+   ],
+   "status": "unconfirmed",
+   "address": "東京都千代田区（見本）"
+  },
+  {
+   "place_id": "mock:u2",
+   "name": "見本ストア 練塀町",
+   "lat": 35.6981,
+   "lng": 139.7762,
+   "evidence": [
+    {
+     "kind": "sns",
+     "url": "https://example.com/sns/17897436",
+     "checked_at": "2026-09-18",
+     "result": "absent",
+     "source_name": "見本"
+    }
+   ],
+   "reasons": [
+    "根拠は「無い・売り切れ」だけ"
+   ],
+   "status": "unconfirmed",
+   "address": "東京都千代田区（見本）"
+  },
+  {
+   "place_id": "mock:u3",
+   "name": "見本センター 岩本町",
+   "lat": 35.6958,
+   "lng": 139.7751,
+   "evidence": [],
+   "reasons": [
+    "根拠が無い"
+   ],
+   "status": "unconfirmed",
+   "address": "東京都千代田区（見本）"
+  }
+ ],
+ "legs": [
+  {
+   "from": 0,
+   "to": 1,
+   "mode": "walk",
+   "depart": "2026-11-29T04:00:00.000Z",
+   "arrive": "2026-11-29T04:04:28.000Z",
+   "duration_s": 268,
+   "distance_m": 336,
+   "summary": "徒歩 約4分"
+  },
+  {
+   "from": 1,
+   "to": 2,
+   "mode": "walk",
+   "depart": "2026-11-29T04:14:28.000Z",
+   "arrive": "2026-11-29T04:18:04.000Z",
+   "duration_s": 216,
+   "distance_m": 270,
+   "summary": "徒歩 約4分"
+  },
+  {
+   "from": 2,
+   "to": 3,
+   "mode": "walk",
+   "depart": "2026-11-29T04:28:04.000Z",
+   "arrive": "2026-11-29T04:32:01.000Z",
+   "duration_s": 237,
+   "distance_m": 297,
+   "summary": "徒歩 約4分"
+  },
+  {
+   "from": 3,
+   "to": 4,
+   "mode": "walk",
+   "depart": "2026-11-29T04:42:01.000Z",
+   "arrive": "2026-11-29T04:44:11.000Z",
+   "duration_s": 130,
+   "distance_m": 163,
+   "summary": "徒歩 約2分"
+  },
+  {
+   "from": 4,
+   "to": 5,
+   "mode": "transit",
+   "depart": "2026-11-29T04:54:11.000Z",
+   "arrive": "2026-11-29T05:01:22.000Z",
+   "duration_s": 431,
+   "distance_m": 539,
+   "summary": "徒歩 約7分"
+  },
+  {
+   "from": 5,
+   "to": 6,
+   "mode": "walk",
+   "depart": "2026-11-29T05:11:22.000Z",
+   "arrive": "2026-11-29T05:14:58.000Z",
+   "duration_s": 216,
+   "distance_m": 270,
+   "summary": "徒歩 約4分"
+  }
+ ],
+ "route_source": "mock",
+ "stay_min": 10,
+ "created_at": "2026-11-28T09:00:00+09:00",
+ "updated_at": "2026-11-28T09:00:00+09:00",
+ "revision": 1,
+ "mock": true
+}

@@ -1,0 +1,162 @@
+{
+  "type": "object",
+  "required": [
+    "answer_type",
+    "title",
+    "condition",
+    "candidates"
+  ],
+  "properties": {
+    "answer_type": {
+      "type": "string",
+      "enum": [
+        "route",
+        "list",
+        "map"
+      ],
+      "description": "答えの形: route=順路 / list=候補を並べて比べる / map=地図に印だけ"
+    },
+    "title": {
+      "type": "string",
+      "description": "答えの題（例: 雨の日の上野 ひとり巡り）"
+    },
+    "condition": {
+      "type": "string",
+      "description": "依頼の条件を1文で（例: 屋内で一人で長く過ごせる）"
+    },
+    "candidates": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "evidence"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "place_id": {
+            "type": "string",
+            "description": "場所の台帳の id（あれば）"
+          },
+          "address": {
+            "type": "string"
+          },
+          "category": {
+            "type": "string",
+            "description": "店・施設・イベントなど"
+          },
+          "hours": {
+            "type": "string"
+          },
+          "hours_url": {
+            "type": "string"
+          },
+          "note": {
+            "type": "string"
+          },
+          "evidence": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "kind",
+                "url",
+                "checked_at",
+                "result",
+                "condition"
+              ],
+              "properties": {
+                "kind": {
+                  "type": "string",
+                  "enum": [
+                    "official_listing",
+                    "official_site",
+                    "sns",
+                    "open_data",
+                    "field"
+                  ]
+                },
+                "condition": {
+                  "type": "string"
+                },
+                "source_id": {
+                  "type": "string",
+                  "description": "取り込み口の id（使った時）"
+                },
+                "url": {
+                  "type": "string"
+                },
+                "checked_at": {
+                  "type": "string",
+                  "description": "YYYY-MM-DD"
+                },
+                "posted_at": {
+                  "type": "string"
+                },
+                "result": {
+                  "type": "string",
+                  "enum": [
+                    "present",
+                    "absent",
+                    "soldout",
+                    "open",
+                    "closed",
+                    "held",
+                    "other"
+                  ]
+                },
+                "quote": {
+                  "type": "string"
+                },
+                "source_name": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "attributes": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "name",
+                "value",
+                "url"
+              ],
+              "properties": {
+                "name": {
+                  "type": "string"
+                },
+                "value": {
+                  "type": "string"
+                },
+                "url": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "route_via": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "maxItems": 8,
+            "description": "answer_type が route で、この候補へ電車で行く時、notes で勧めた経路の乗り換え駅・降りる駅・路線名（transit の結果の legs に出る名前のまま。例: [\"飯田橋\", \"有楽町線\"]）。地図の線はこれに合う経路で描く。"
+          }
+        }
+      }
+    },
+    "profile_hints": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "notes": {
+      "type": "string"
+    }
+  }
+}
